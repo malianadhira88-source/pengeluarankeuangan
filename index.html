@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catatan Keuangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Catatan Keuangan</h2>
+
+    <!-- Kartu Saldo Utama -->
+    <div class="saldo-box">
+      <p>Saldo Saat Ini</p>
+      <h1 id="saldo">Rp 0</h1>
+    </div>
+
+    <!-- Ringkasan Pemasukan & Pengeluaran -->
+    <div class="ringkasan">
+      <div class="card pemasukan">
+        <span>Pemasukan</span>
+        <p id="total-masuk">+Rp 0</p>
+      </div>
+      <div class="card pengeluaran">
+        <span>Pengeluaran</span>
+        <p id="total-keluar">-Rp 0</p>
+      </div>
+    </div>
+
+    <!-- Form Tambah Transaksi -->
+    <form id="form-transaksi">
+      <h3>Tambah Transaksi Baru</h3>
+      <input type="text" id="keterangan" placeholder="Keterangan (misal: Gaji, Beli Makan)" required>
+      <input type="number" id="jumlah" placeholder="Jumlah (Rp)" required>
+      <select id="jenis">
+        <option value="masuk">Pemasukan (+)</option>
+        <option value="keluar">Pengeluaran (-)</option>
+      </select>
+      <button type="submit">Simpan Transaksi</button>
+    </form>
+
+    <!-- Daftar Riwayat -->
+    <h3>Riwayat Transaksi</h3>
+    <ul id="daftar-transaksi" class="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
